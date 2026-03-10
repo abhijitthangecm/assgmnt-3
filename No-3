@@ -1,0 +1,152 @@
+problem-1
+import java.util.Scanner;
+
+public class SumTwoNumbers {
+
+    static int sumOfTwoNumbers(int a, int b) {
+        return a + b;
+    }
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter first number: ");
+        int num1 = sc.nextInt();
+
+        System.out.print("Enter second number: ");
+        int num2 = sc.nextInt();
+
+        int sum = sumOfTwoNumbers(num1, num2);
+
+        System.out.println("The sum of " + num1 + " and " + num2 + " is " + sum);
+    }
+}
+
+problem 2
+import java.util.Scanner;
+
+public class AgeChecker {
+
+    static void checkAgeCategory(int age) {
+
+        if(age < 18)
+            System.out.println("You are a minor.");
+        else if(age < 60)
+            System.out.println("You are an adult.");
+        else
+            System.out.println("You are a senior citizen.");
+    }
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter your age: ");
+        int age = sc.nextInt();
+
+        checkAgeCategory(age);
+    }
+}
+
+problem -3
+public class EvenNumbers {
+
+    static void printEvenNumbers() {
+
+        int i = 1;
+
+        while(i <= 50) {
+
+            if(i % 2 == 0)
+                System.out.print(i + " ");
+
+            i++;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        printEvenNumbers();
+    }
+}
+
+problem -4
+import java.util.Scanner;
+
+public class PositiveNumber {
+
+    static void askForPositiveNumber() {
+
+        Scanner sc = new Scanner(System.in);
+        int num;
+
+        do {
+            System.out.print("Enter a positive number: ");
+            num = sc.nextInt();
+        }
+        while(num <= 0);
+
+        System.out.println("You entered a positive number: " + num);
+    }
+
+    public static void main(String[] args) {
+
+        askForPositiveNumber();
+    }
+}
+
+problem -5
+import java.util.Scanner;
+
+public class MultiplicationTable {
+
+    static void printMultiplicationTable(int n) {
+
+        for(int i = 1; i <= 10; i++) {
+
+            System.out.println(n + " x " + i + " = " + (n*i));
+        }
+    }
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+
+        printMultiplicationTable(num);
+    }
+}
+
+problem -6
+
+import java.util.Scanner;
+
+public class Sum1ToN {
+
+    static int calculateSum(int n) {
+
+        int sum = 0;
+
+        for(int i = 1; i <= n; i++) {
+            sum = sum + i;
+        }
+
+        return sum;
+    }
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int n = sc.nextInt();
+
+        int result = calculateSum(n);
+
+        System.out.println("The sum of numbers from 1 to " + n + " is: " + result);
+    }
+}
+
